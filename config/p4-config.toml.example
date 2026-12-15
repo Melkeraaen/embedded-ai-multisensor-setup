@@ -1,0 +1,8 @@
+# Eksempel på de lokale innstillingene som p4.sh configure lagrer på Pi-en.
+wifi_name = "PresenceLab"
+wifi_password = "FYLL_INN_LOKALT"
+mqtt_host = "10.42.0.1"
+mqtt_port = 1883
+mqtt_user = "presence"
+mqtt_password = "FYLL_INN_LOKALT"
+logger_host = "127.0.0.1"

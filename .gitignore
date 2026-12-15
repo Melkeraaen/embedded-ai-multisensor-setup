@@ -1,0 +1,33 @@
+# Lokale innstillinger, passord og verktøy på Pi-en
+runtime/
+p4-config.toml
+secrets.h
+.env
+.env.*
+*.hef
+
+# Python og Jupyter
+.venv*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Målinger og filer som notatboka lager
+data/
+*.sqlite3*
+*.sqlite
+*.db
+analysis/cache/
+analysis/figures/
+analysis/results/
+
+# Bygg og lokale redigeringsfiler
+build/
+*.bin
+*.elf
+*.o
+.DS_Store
+.vscode/
+.idea/

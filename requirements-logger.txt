@@ -1,0 +1,2 @@
+# MQTT-klient for loggeren og tilkoblingstesten.
+paho-mqtt==2.1.0
